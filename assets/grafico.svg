@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<rect width="760" height="340" fill="#1d2422"/>
+<rect x="14" y="14" width="732" height="312" fill="none" stroke="#8fa8a0" stroke-width="2"/>
+<text x="36" y="50" font-family="monospace" font-size="19" fill="#f3ead8">ARA 781 — custo próprio por nó (demo)</text>
+<text x="36" y="74" font-family="monospace" font-size="13" fill="#a8bfb6">custo total 19.961,13 · gargalo: Seq Scan em pedidos · 5 alertas</text>
+<text x="36" y="116" font-family="monospace" font-size="13" fill="#f3ead8">Seq Scan em pedidos</text>
+<rect x="300" y="100" width="360" height="20" fill="#2c3835"/>
+<rect x="300" y="100" width="360" height="20" fill="#c0392b"/>
+<text x="672" y="116" font-family="monospace" font-size="13" fill="#f3ead8">76,3%</text>
+<text x="36" y="160" font-family="monospace" font-size="13" fill="#f3ead8">Hash Join</text>
+<rect x="300" y="144" width="360" height="20" fill="#2c3835"/>
+<rect x="300" y="144" width="103" height="20" fill="#d97706"/>
+<text x="672" y="160" font-family="monospace" font-size="13" fill="#f3ead8">21,8%</text>
+<text x="36" y="204" font-family="monospace" font-size="13" fill="#f3ead8">Index Scan em clientes</text>
+<rect x="300" y="188" width="360" height="20" fill="#2c3835"/>
+<rect x="300" y="188" width="5" height="20" fill="#1f7a5c"/>
+<text x="672" y="204" font-family="monospace" font-size="13" fill="#f3ead8">1,1%</text>
+<text x="36" y="248" font-family="monospace" font-size="13" fill="#f3ead8">Sort</text>
+<rect x="300" y="232" width="360" height="20" fill="#2c3835"/>
+<rect x="300" y="232" width="4" height="20" fill="#2563eb"/>
+<text x="672" y="248" font-family="monospace" font-size="13" fill="#f3ead8">0,9%</text>
+<text x="36" y="292" font-family="monospace" font-size="13" fill="#f3ead8">Hash</text>
+<rect x="300" y="276" width="360" height="20" fill="#2c3835"/>
+<rect x="300" y="276" width="3" height="20" fill="#6d4c2f"/>
+<text x="672" y="292" font-family="monospace" font-size="13" fill="#f3ead8">0,0%</text>
+</svg>
